@@ -7,7 +7,7 @@ description:
 
 <h2>Informations pratiques</h2>
 <ul>
-  <li><strong>Semestre:</strong> Automne 2025</li>
+  <li><strong>Semestre:</strong> Automne 2026</li>
   <li><strong>Localisation:</strong> Campus Amyot, Salle 4</li>
   <li><strong>Fréquence:</strong> Tous les vendredis de 10h15 à 12h15</li>
 </ul>
@@ -16,8 +16,6 @@ description:
 <ul>
   <li><a href="/assets/courses/measure/polycopie.pdf" target="_blank">Polycopié (sans preuves)</a></li>
   <li><a href="/assets/courses/measure/polycopie_with_proofs.pdf" target="_blank">Polycopié (avec preuves)</a></li>
-  <li><a href="/assets/courses/measure/polycopie_old.pdf" target="_blank">Polycopié (sans preuves) - Ancienne version</a></li>
-  <li><a href="/assets/courses/measure/polycopie_with_proofs_old.pdf" target="_blank">Polycopié (avec preuves) - Ancienne version</a></li>
   <li><a href="/assets/courses/measure/TD1.pdf" target="_blank">TD1</a></li>
   <li><a href="/assets/courses/measure/TD2.pdf" target="_blank">TD2</a></li>
   <li><a href="/assets/courses/measure/TD3.pdf" target="_blank">TD3</a></li>
