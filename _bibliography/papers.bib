@@ -4,16 +4,30 @@
 @string{aps = {American Physical Society,}}
 
 @article{braun2026epicl,
-  title={Super-Level-Set Regression: Conditional Quantiles via Volume Minimization},
+  title={EpICL: Epistemic Tabular Foundation Models for Full Bayesian Inferences},
   author={Braun, Sacha and Jordan, Michael I and Bach, Francis and Holzmüller* David},
-  abstract={Tabular foundation models (TFMs) are currently redefining what is possible in tabular learning, by predicting test set labels from test inputs and the training set in one forward pass. They learn to approximate Bayesian inference, but output only the posterior mean of the conditional law PY∣X, not the posterior over it. They thus give no credible interval for a functional of PY∣X such as 𝔼[Y|x], and cannot split their uncertainty into an epistemic part, which more data would remove, and an aleatoric part, which it would not. We introduce EpICL (Epistemic In-Context Learning), the first example of an epistemic TFM, which combines the advantages of TFMs for tabular regression and neural processes for modeling full posteriors. For more accurate posteriors, EpICL introduces a warped Student-t process head, which is optionally combined with a latent-variable model, and can be transferred to new TFMs without retraining through copula coupling. On BeyondArena, our models hold the five highest Elo scores in joint likelihood, and beat Kumo Tabular-L, the recent state of the art, on up to 36 out of 38 datasets. We also show that this facilitates large progress in many downstream tasks: For example, our models outperform previous methods in batch active learning, give twice as narrow intervals for average treatment effects at the same coverage level compared to baselines, or outperform every baseline in estimating Bayes risks. Pre-training code and weights can be found at https://github.com/ElSacho/EpICL.
+  abstract={Tabular foundation models (TFMs) are currently redefining what is possible in tabular learning, 
+  by predicting test set labels from test inputs and the training set in one forward pass. They learn to
+  approximate Bayesian inference, but output only the posterior mean of the conditional law PY∣X, not the 
+  posterior over it. They thus give no credible interval for a functional of PY∣X such as 𝔼[Y|x], and cannot 
+  split their uncertainty into an epistemic part, which more data would remove, and an aleatoric part, which 
+  it would not. We introduce EpICL (Epistemic In-Context Learning), the first example of an epistemic TFM, which 
+  combines the advantages of TFMs for tabular regression and neural processes for modeling full posteriors. 
+  For more accurate posteriors, EpICL introduces a warped Student-t process head, which is optionally combined 
+  with a latent-variable model, and can be transferred to new TFMs without retraining through copula coupling. 
+  On BeyondArena, our models hold the five highest Elo scores in joint likelihood, and beat Kumo Tabular-L, the
+  recent state of the art, on up to 36 out of 38 datasets. We also show that this facilitates large progress 
+  in many downstream tasks: For example, our models outperform previous methods in batch active learning, give
+  twice as narrow intervals for average treatment effects at the same coverage level compared to baselines, 
+  or outperform every baseline in estimating Bayes risks. Pre-training code and weights can be found at
+  https://github.com/ElSacho/EpICL.
 },
   journal={arXiv},
   url={https://arxiv.org/abs/2612.04473},
   selected={true},
   pdf={https://arxiv.org/abs/2612.04473},
   code={https://github.com/ElSacho/EpICL},
-  preview={fig1_toy.pdf},
+  preview={fig_1_toy.png},
   year={2026}
 }
 
@@ -139,4 +153,3 @@ demonstrated in our experiments on real-world datasets.},
   code={https://github.com/ElSacho/MVCS},
   preview={mvcs_preview.png},
 }
-
